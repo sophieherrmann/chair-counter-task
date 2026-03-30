@@ -15,7 +15,7 @@ Built for Apartment And Chair Delivery Limited to automate the manual counting p
 
 ## Floor plan format
 
-- Walls: `+`, `-`, `|`, `/`
+- Walls: `+`, `-`, `|`, `/`, `\`
 - Room names: enclosed in parentheses, e.g. `(living room)`
 - Chairs: single uppercase letters (`W`, `P`, `S`, `C`) placed inside rooms
 
@@ -69,7 +69,7 @@ W: 0, P: 1, S: 0, C: 0
 Use `--verbose` / `-v` for debug output (printed to stderr):
 
 ```sh
-uv run python chair_counter.py rooms.txt -v
+uv run python chair_counter.py example_data/rooms.txt -v
 ```
 
 ## How it works
