@@ -7,7 +7,7 @@ from typing import Annotated
 import typer
 
 
-WALL_CHARS = {"+", "-", "|", "/"}
+WALL_CHARS = {"+", "-", "|", "/", "\\"}
 CHAIR_TYPES = ("W", "P", "S", "C")
 
 
@@ -73,11 +73,6 @@ def main(
     ] = False,
 ) -> None:
     """Count chair types per room in an ASCII floor plan."""
-    logging.basicConfig(
-        level=logging.DEBUG if verbose else logging.WARNING,
-        format="%(levelname)s: %(message)s",
-    )
-
     text = floor_plan.read_text()
 
     grid = parse_grid(text)
